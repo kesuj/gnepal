@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G. Nepal: drones, robotics and AI, Buddhanagar, Kathmandu</title>
+<meta name="description" content="G. Nepal is a research and development company in Buddhanagar, Kathmandu. We string power lines and map ground with drones, flew the Rasuwa flood response with the Nepal Army, and teach drones, robotics and AI in our own lab.">
+<meta name="theme-color" content="#0A2A1D">
+<meta property="og:type" content="website">
+<meta property="og:title" content="G. Nepal: drones, robotics and AI">
+<meta property="og:description" content="Drone stringing and mapping, the Rasuwa flood response, our lab in Buddhanagar, classes for schools and students.">
+<meta property="og:image" content="https://kesuj.github.io/gnepal/assets/og.jpg">
+<meta property="og:url" content="https://kesuj.github.io/gnepal/">
+<link rel="canonical" href="https://kesuj.github.io/gnepal/">
+<link rel="icon" href="assets/icon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/icon-512.png" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="top">
+  <a class="brand" href="#top" aria-label="G. Nepal, back to the top">
+    <img src="assets/logo-mark-96.png" srcset="assets/logo-mark-96.png 1x, assets/logo-mark-192.png 2x" width="40" height="40" alt="">
+    <span translate="no">G. Nepal</span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#drones">Drone work</a>
+    <a href="#rasuwa">Rasuwa</a>
+    <a href="#lab">Lab</a>
+    <a href="#classes">Classes</a>
+    <a href="#public">Public work</a>
+    <a href="#ventures">Ventures</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="call" href="tel:+9779845698805">+977 984-5698805</a>
+</header>
+
+<main id="main">
+
+<!-- ============ first screen: a span across the Bhote Koshi ============ -->
+<section class="hero" id="top" aria-labelledby="hero-h">
+  <div class="intro">
+    <h1 id="hero-h" translate="no">G. Nepal</h1>
+    <div class="intro-text">
+      <p class="say">Research and development in drones, robotics and AI, from our lab in Buddhanagar, Kathmandu.</p>
+      <p>We string power lines and map ground with drones. After the Rasuwa flood we flew with the Nepal Army. And we teach students to build what we build.</p>
+      <a class="button" href="#contact">Tell us about your project</a>
+    </div>
+  </div>
+
+  <figure class="span" id="span">
+    <div class="span-stage" id="span-stage">
+      <svg class="span-svg" id="span-svg" role="img" aria-labelledby="span-title">
+        <title id="span-title">A drone carrying a pilot line across the Bhote Koshi valley in Rasuwa, from tower 1 to tower 2</title>
+        <defs>
+          <linearGradient id="haze" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="260"><stop offset="0" stop-color="#0E3626" stop-opacity="0"/><stop offset="1" stop-color="#0E3626"/></linearGradient>
+          <linearGradient id="haze-line" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="260"><stop offset="0" stop-color="#9FDDB4" stop-opacity="0"/><stop offset="1" stop-color="#9FDDB4" stop-opacity=".34"/></linearGradient>
+        </defs>
+        <path id="ridge-back" class="ridge-back"></path>
+        <g id="levels" class="levels"></g>
+        <path id="terrain" class="terrain"></path>
+        <path id="terrain-edge" class="terrain-edge"></path>
+        <g id="level-labels" class="levels"></g>
+        <g id="samples" class="samples"></g>
+        <g id="river" class="river"></g>
+        <g id="towers" class="towers"></g>
+        <path id="line-conductor-glow" class="ln ln-glow"></path>
+        <path id="line-pilot" class="ln ln-pilot"></path>
+        <path id="line-rope" class="ln ln-rope"></path>
+        <path id="line-steel" class="ln ln-steel"></path>
+        <path id="line-conductor" class="ln ln-conductor"></path>
+        <path id="line-current" class="ln ln-current"></path>
+        <g id="target" class="target"><circle r="15"></circle><circle class="dot" r="3"></circle></g>
+        <g id="snag" class="snag"><circle r="9"></circle></g>
+      </svg>
+      <button type="button" class="drone" id="drone" aria-describedby="span-status">
+        <span class="vh">Drone. Use the arrow keys to fly, hold Shift for bigger steps, press Enter to drop the line into the pulley.</span>
+        <svg viewBox="0 0 64 34" aria-hidden="true">
+          <ellipse class="prop" cx="10" cy="6" rx="10" ry="2.2"></ellipse>
+          <ellipse class="prop p2" cx="54" cy="6" rx="10" ry="2.2"></ellipse>
+          <path class="arm" d="M10 9V12H54V9"></path>
+          <rect class="motor" x="7" y="7" width="6" height="5"></rect>
+          <rect class="motor" x="51" y="7" width="6" height="5"></rect>
+          <rect class="body" x="22" y="11" width="20" height="9"></rect>
+          <circle class="gps" cx="32" cy="9" r="2.6"></circle>
+          <path class="legs" d="M25 20L21 27M39 20L43 27"></path>
+          <path class="hook" d="M32 20V25"></path>
+        </svg>
+      </button>
+      <div class="drone-hint" id="drone-hint">
+        <p aria-hidden="true">Drag the drone to the ring on tower&nbsp;2</p>
+        <button type="button" class="hint-fly" id="hint-fly">or let it fly itself</button>
+      </div>
+    </div>
+    <div class="span-ui">
+      <p class="status" id="span-status" role="status" aria-live="polite">Drag the drone to the ring on tower 2. The pilot line is tied off at tower 1, so keep it clear of the slope.</p>
+      <dl class="readout">
+        <div><dt>Line out</dt><dd id="ro-line">0 m</dd></div>
+        <div><dt>Closest to the ground</dt><dd id="ro-gap">0 m</dd></div>
+        <div><dt>Drone height</dt><dd id="ro-alt">0 m</dd></div>
+      </dl>
+      <div class="span-actions">
+        <button type="button" class="button" id="autofly">Fly it for me</button>
+        <button type="button" class="textbutton" id="restart" hidden>Start again</button>
+      </div>
+      <figcaption>The ground is real: SRTM 30&nbsp;m elevations across the Bhote Koshi valley at 28.25&deg;&nbsp;N, Rasuwa, drawn to true scale, with the same valley 1.3&nbsp;km north behind it. Towers, span and line are drawn for this page.</figcaption>
+    </div>
+  </figure>
+</section>
+
+<!-- ============ drone work ============ -->
+<section class="drones" id="drones" aria-labelledby="drones-h">
+  <h2 id="drones-h" class="vh">Drone work</h2>
+
+  <article class="stringing" aria-labelledby="stringing-h">
+    <div class="stringing-text">
+      <h3 id="stringing-h" class="h2">Stringing power lines</h3>
+      <p class="say">The first rope across a new span is the hard one. Over a river, a gorge or a road, a crew would carry it down one slope and up the other.</p>
+      <p>We fly it across instead. The drone carries a light pilot line from tower to tower and lays it in the stringing pulleys. The line crew pulls everything else through behind it. On a span like the one above, that is a few hours of flying instead of days of walking.</p>
+      <p>We send a pilot, a co-pilot and an engineer, with the drone, the pilot line and the flight permission from CAAN. It pays off on spans over rivers, gorges, roads and slopes a crew cannot easily walk.</p>
+    </div>
+    <figure class="pulls">
+      <ol>
+        <li style="--w:1.5px">
+          <svg viewBox="0 0 600 64" preserveAspectRatio="none" aria-hidden="true"><path d="M8 14Q300 58 592 14"/><circle cx="8" cy="14" r="6"/><circle cx="592" cy="14" r="6"/></svg>
+          <b>Pilot line</b><span>Flown across by the drone. Light enough to carry, strong enough to pull the next one.</span>
+        </li>
+        <li style="--w:3.5px">
+          <svg viewBox="0 0 600 64" preserveAspectRatio="none" aria-hidden="true"><path d="M8 14Q300 52 592 14"/><circle cx="8" cy="14" r="6"/><circle cx="592" cy="14" r="6"/></svg>
+          <b>Pilot rope</b><span>Pulled through by the pilot line.</span>
+        </li>
+        <li style="--w:6px">
+          <svg viewBox="0 0 600 64" preserveAspectRatio="none" aria-hidden="true"><path d="M8 14Q300 46 592 14"/><circle cx="8" cy="14" r="6"/><circle cx="592" cy="14" r="6"/></svg>
+          <b>Steel pulling rope</b><span>Pulled through by the pilot rope.</span>
+        </li>
+        <li class="last" style="--w:10px">
+          <svg viewBox="0 0 600 64" preserveAspectRatio="none" aria-hidden="true"><path d="M8 14Q300 40 592 14"/><circle cx="8" cy="14" r="6"/><circle cx="592" cy="14" r="6"/></svg>
+          <b>Conductor</b><span>Pulled through last, under tension, by the crew&rsquo;s puller and tensioner.</span>
+        </li>
+      </ol>
+      <figcaption>Each line pulls through the next, heavier one.</figcaption>
+    </figure>
+  </article>
+
+  <article class="mapping" aria-labelledby="mapping-h">
+    <figure class="launch">
+      <img src="assets/photos/hexacopter-launch.jpg" width="1300" height="1720" loading="lazy" alt="One of our team holds a hexacopter overhead at the moment of launch, on a playing field under a grey sky">
+    </figure>
+    <div class="mapping-text">
+      <h3 id="mapping-h" class="h2">Mapping and survey</h3>
+      <p class="say">We plan waypoint flights over a site, from terraced hillsides to scattered settlements, and turn the photographs into maps you can measure on.</p>
+      <dl class="outputs">
+        <div><dt>Orthophoto</dt><dd>One photograph of the whole site, corrected to true scale.</dd></div>
+        <div><dt>Surface model</dt><dd>The height of the ground and everything standing on it.</dd></div>
+        <div><dt>Contours</dt><dd>Lines of equal height, ready for design drawings.</dd></div>
+        <div><dt>Repeat surveys</dt><dd>The same flight weeks or months apart, to see what changed.</dd></div>
+      </dl>
+      <p>For roads, hydropower and transmission routes, land and building sites, and ground after a disaster.</p>
+      <a class="textlink" href="#contact" data-topic="Mapping and survey">Ask for a survey</a>
+    </div>
+    <figure class="check">
+      <img src="assets/photos/preflight-check.jpg" width="1600" height="1067" loading="lazy" alt="Three of our team checking a quadcopter and its radio outdoors before a flight">
+      <figcaption>Checks before a flight.</figcaption>
+    </figure>
+  </article>
+</section>
+
+<!-- ============ Rasuwa ============ -->
+<section class="rasuwa" id="rasuwa" aria-labelledby="rasuwa-h">
+  <h2 id="rasuwa-h" class="rasuwa-h">Rasuwa and Nuwakot, August&nbsp;2026</h2>
+  <div class="rasuwa-text">
+    <p class="say">On 26 August 2026 the Bhote Koshi flooded through Rasuwa. On the directive of the Prime Minister&rsquo;s Office, the Nepal Army took our team and drones in.</p>
+    <p>We flew survey missions over damaged ground, settlements, roads and bridges along the Rasuwa and Trishuli corridor, and turned the photographs into maps for search, rescue and relief planning.</p>
+    <dl class="dates">
+      <div><dt>26 Aug</dt><dd>The Bhote Koshi floods through Rasuwa.</dd></div>
+      <div><dt>28 Aug</dt><dd>The orthophoto beside this text is processed: the Trishuli riverbed at Bidur, Nuwakot.</dd></div>
+    </dl>
+  </div>
+  <figure class="ortho" id="ortho">
+    <div class="ortho-stage">
+      <img src="assets/photos/ortho-trishuli-bidur.webp" width="1068" height="927" loading="lazy" alt="Orthophoto of the Trishuli at Bidur: a brown river between wide grey banks of sediment, a winding road and trees on the west bank, houses and fields on the east bank">
+      <svg class="sweep" id="sweep" viewBox="0 0 1068 927" preserveAspectRatio="none" aria-hidden="true"></svg>
+    </div>
+    <div class="ortho-ui">
+      <button type="button" class="button ghost" id="fly-survey">Fly the survey</button>
+      <label class="range">
+        <span>Survey flown</span>
+        <input type="range" id="survey" min="0" max="100" value="100" step="1">
+        <output id="survey-out" for="survey" aria-live="off">100%</output>
+      </label>
+    </div>
+    <figcaption>One of our orthophotos, processed on 28 August 2026: the Trishuli riverbed at Bidur, Nuwakot. North is up. The flight lines are drawn to show how a survey covers ground.</figcaption>
+  </figure>
+</section>
+
+<!-- ============ the lab ============ -->
+<section class="lab" id="lab" aria-labelledby="lab-h">
+  <div class="lab-head">
+    <h2 id="lab-h">The lab in Buddhanagar</h2>
+    <p class="say">We research and build in three areas: drones, robotics and AI. They keep running into each other. A drone is a robot that has to fly, and both need AI to make sense of what their sensors see.</p>
+    <p>Everything starts on the benches of our lab on Tri Ratna Marg, Buddhanagar. Our drones are built and repaired here, robots are prototyped here, and students train on the same benches.</p>
+  </div>
+
+  <figure class="bench" id="bench">
+    <div class="bench-stage">
+      <img src="assets/photos/lab-hexacopter-bench.jpg" width="2000" height="1334" loading="lazy" alt="Students at a long bench in our lab: an Arduino circuit, a multimeter, a radio transmitter and a hexacopter with a white cover">
+      <button type="button" class="ring" style="left:59%;top:57%" aria-pressed="false" data-note="A hexacopter of ours, opened up for a class. The GPS sits on top; the flight controller is under the white cover."><span class="vh">Hexacopter</span></button>
+      <button type="button" class="ring" style="left:58%;top:84%" aria-pressed="false" data-note="The radio transmitter it is flown with."><span class="vh">Radio transmitter</span></button>
+      <button type="button" class="ring" style="left:26%;top:72%" aria-pressed="false" data-note="A multimeter. Wiring gets checked before a battery goes in."><span class="vh">Multimeter</span></button>
+      <button type="button" class="ring" style="left:18%;top:43%" aria-pressed="false" data-note="An Arduino circuit on a breadboard, wired by the students."><span class="vh">Arduino circuit</span></button>
+    </div>
+    <figcaption class="bench-note" id="bench-note" aria-live="polite">Tap a ring to see what is on the bench.</figcaption>
+  </figure>
+
+  <div class="lab-list">
+    <h3>On the benches</h3>
+    <dl>
+      <div><dt>Drones</dt><dd>Hexacopters and quadcopters we build, repair and fly ourselves, with their flight controllers, radios and batteries.</dd></div>
+      <div><dt>Robotics</dt><dd>Robot car kits, motors and sensors, micro:bit, Arduino and ESP32 boards.</dd></div>
+      <div><dt>AI</dt><dd>Python, datasets the students collect themselves, and models small enough to run on a robot.</dd></div>
+      <div><dt>3D printing</dt><dd>A Bambu Lab P2S that prints drone cases, mounts and parts for our builds.</dd></div>
+    </dl>
+  </div>
+
+  <div class="lab-strip">
+    <figure class="ls-a"><img src="assets/photos/lab-benches.jpg" width="1600" height="1067" loading="lazy" alt="A full class at the lab benches with laptops, robot cars and parts trays"><figcaption>A full class at the benches.</figcaption></figure>
+    <figure class="ls-b"><img src="assets/photos/quadcopter-frame.jpg" width="1000" height="1500" loading="lazy" alt="One of our team holding a quadcopter with red arms and white propellers"><figcaption>A quadcopter built at the lab.</figcaption></figure>
+    <figure class="ls-c"><img src="assets/photos/keychains.jpg" width="1584" height="732" loading="lazy" alt="Three green keychain designs: a drone, a chip and a robot, each carrying the G. Nepal mark"><figcaption>Keychains we designed for the printer: a drone, a chip and a robot.</figcaption></figure>
+  </div>
+</section>
+
+<!-- ============ classes ============ -->
+<section class="classes" id="classes" aria-labelledby="classes-h">
+  <h2 id="classes-h">Classes</h2>
+
+  <div class="school">
+    <div class="school-text">
+      <h3>Robotics, AI and drones as one school subject</h3>
+      <p>G.&nbsp;Robotics runs a full year inside the school timetable for Grades VI to XII: 40 teaching weeks in 4 terms, with 1 instructor for every 12 students. Grades VI to VIII build on kits with block coding. Grades IX to XII wire, solder and code on bare boards, in Python and C. We also train the school&rsquo;s own teachers.</p>
+    </div>
+
+    <div class="class-photos">
+      <figure class="cp-a"><img src="assets/photos/class-arduino.jpg" width="1400" height="934" loading="lazy" alt="Two students wiring an Arduino circuit on a breadboard"></figure>
+      <figure class="cp-b"><img src="assets/photos/school-robot-group.jpg" width="1000" height="1333" loading="lazy" alt="Four school students in red uniforms holding the robot car they built"></figure>
+      <figure class="cp-c"><img src="assets/photos/class-explaining.jpg" width="1400" height="1245" loading="lazy" alt="An instructor explaining a circuit to a student at the lab bench"></figure>
+      <figure class="cp-d"><img src="assets/photos/school-outreach.jpg" width="1400" height="1050" loading="lazy" alt="One of our team showing a robot to a room of young students sitting on the floor"></figure>
+    </div>
+
+    <div class="year" id="year">
+      <div class="terms" role="tablist" aria-label="The four school terms">
+        <button type="button" role="tab" id="tab-1" aria-controls="term-1" aria-selected="true"><span>Term 1</span>Foundations</button>
+        <button type="button" role="tab" id="tab-2" aria-controls="term-2" aria-selected="false" tabindex="-1"><span>Term 2</span>Sensing and control</button>
+        <button type="button" role="tab" id="tab-3" aria-controls="term-3" aria-selected="false" tabindex="-1"><span>Term 3</span>Intelligence</button>
+        <button type="button" role="tab" id="tab-4" aria-controls="term-4" aria-selected="false" tabindex="-1"><span>Term 4</span>Flight and capstone</button>
+      </div>
+      <ol class="months" aria-label="Nepali months, Baishakh to Chaitra">
+        <li><span lang="ne">बैशाख</span>Baishakh</li><li><span lang="ne">जेठ</span>Jestha</li><li><span lang="ne">असार</span>Asar</li>
+        <li><span lang="ne">साउन</span>Shrawan</li><li><span lang="ne">भदौ</span>Bhadra</li><li><span lang="ne">असोज</span>Ashoj</li>
+        <li><span lang="ne">कात्तिक</span>Kartik</li><li><span lang="ne">मंसिर</span>Mangsir</li><li><span lang="ne">पुस</span>Poush</li>
+        <li><span lang="ne">माघ</span>Magh</li><li><span lang="ne">फागुन</span>Falgun</li><li><span lang="ne">चैत</span>Chaitra</li>
+      </ol>
+      <div class="term" role="tabpanel" tabindex="0" id="term-1" aria-labelledby="tab-1">
+        <p>Baishakh to Asar. Mechanisms, drivetrains and block coding on micro:bit. Bench habits, and the first control loop that overshoots.</p>
+        <p class="gate">Ends with a bench check.</p>
+      </div>
+      <div class="term" role="tabpanel" tabindex="0" id="term-2" aria-labelledby="tab-2" hidden>
+        <p>Shrawan to Ashoj. Arduino and ESP32 with real sensors and motors. Students explain a circuit at the bench: what each part does, and how they found the fault.</p>
+        <p class="gate">Ends with a circuit viva.</p>
+      </div>
+      <div class="term" role="tabpanel" tabindex="0" id="term-3" aria-labelledby="tab-3" hidden>
+        <p>Kartik to Poush. Python and data. The class collects and labels its own data, then finds out where the model fails and why.</p>
+        <p class="gate">Ends with a notebook review.</p>
+      </div>
+      <div class="term" role="tabpanel" tabindex="0" id="term-4" aria-labelledby="tab-4" hidden>
+        <p>Magh to Chaitra. A drone build, then a project carried through to a public demonstration for staff, parents and classmates.</p>
+        <p class="gate">Ends with the showcase.</p>
+      </div>
+    </div>
+
+    <p class="ways">Schools take it as a full year inside school hours, or as one session a week. Students whose school does not run it yet can do it at our lab, in term time or in holiday batches.</p>
+  </div>
+
+  <div class="courses">
+    <h3>Courses at the lab</h3>
+    <ul class="course-list">
+      <li><b>Drones: design, build and fly</b><span>21 modules in 6 phases. The build is a Hexsoon 450 frame around a Cube Orange flight controller.</span></li>
+      <li><b>3D printing</b><span>4 days, 3 hours a day: Tinkercad, slicing, AutoCAD and finishing, then you run the printer yourself.</span></li>
+      <li><b>Robotics</b><span>Arduino and ESP32, sensors and motors, from a first circuit to a robot car that drives itself.</span></li>
+      <li><b>AI</b><span>Python and real data, up to a model that runs on a robot.</span></li>
+      <li><b>Lab days for schools</b><span>Bring a class to Buddhanagar for a day on the benches.</span></li>
+    </ul>
+    <a class="button" href="#contact" data-topic="Lab classes">Ask about the next batch</a>
+  </div>
+</section>
+
+<!-- ============ public work ============ -->
+<section class="public" id="public" aria-labelledby="public-h">
+  <div class="public-head">
+    <h2 id="public-h">Public work</h2>
+    <p class="say">Systems for cities and government offices, built to work on an ordinary phone: SMS where apps and data do not reach, Nepali and English, light on bandwidth.</p>
+  </div>
+
+<article class="cycles" id="cycles" aria-labelledby="cycles-h">
+  <div class="cycles-text">
+    <h3 id="cycles-h" class="h2">Shared bicycles for Lalitpur</h3>
+    <p class="say">We have signed with Nepal Cycle Society (NCS) to roll out QR bicycles in Lalitpur Metropolitan City.</p>
+    <p>Scan the code on the lock with your phone, ride, and park it for the next person.</p>
+  </div>
+  <figure class="bike" id="bike">
+    <svg viewBox="0 0 460 250" role="img" aria-labelledby="bike-title">
+      <title id="bike-title">A shared city bicycle with a front basket and a QR code on its rear-wheel lock</title>
+      <path class="fender" d="M43 172.2A68 68 0 0 1 168.9 150"/>
+      <path class="fender" d="M293.1 150A68 68 0 0 1 419 172.2"/>
+      <g class="wheel" id="wheel-r"><circle class="tyre" cx="110" cy="184" r="60"/><circle class="rim" cx="110" cy="184" r="52"/><path class="spokes" d="M110 132V236M58 184H162M73.2 147.2L146.8 220.8M73.2 220.8L146.8 147.2"/><circle class="hub" cx="110" cy="184" r="5"/></g>
+      <g class="wheel" id="wheel-f"><circle class="tyre" cx="352" cy="184" r="60"/><circle class="rim" cx="352" cy="184" r="52"/><path class="spokes" d="M352 132V236M300 184H404M315.2 147.2L388.8 220.8M315.2 220.8L388.8 147.2"/><circle class="hub" cx="352" cy="184" r="5"/></g>
+      <path class="guard" d="M112 178L222 172A16 16 0 0 1 222 204L112 190Z"/>
+      <path class="frame" d="M110 184L222 188L200 96L110 184"/>
+      <path class="frame" d="M222 188C252 172 300 152 334 118L326 92"/>
+      <path class="frame" d="M334 118Q346 150 352 184"/>
+      <path class="post" d="M200 96L195 74M326 92L322 70Q312 62 298 66M334 106L340 98"/>
+      <path class="saddle" d="M180 73Q196 64 215 70L211 77Q197 75 184 78Z"/>
+      <circle class="crank" cx="222" cy="188" r="11"/><path class="post" d="M222 188L234 209M226 209H244"/>
+      <g class="basket"><rect class="bk" x="336" y="54" width="70" height="44"/><path class="bk" d="M350 54V98M364 54V98M378 54V98M392 54V98M336 68H406"/><rect class="plate" x="339" y="73" width="64" height="22"/><text x="371" y="88.5" text-anchor="middle" lang="ne">ललितपुर</text></g>
+      <g class="lock" id="lock">
+        <path class="shackle" id="shackle" d="M138 140V160"/>
+        <rect class="lock-body" x="124" y="110" width="44" height="30"/>
+        <g class="qr"><rect x="128" y="114" width="7" height="7"/><rect x="154" y="114" width="7" height="7"/><rect x="128" y="129" width="7" height="7"/><rect x="139" y="115" width="3" height="3"/><rect x="143" y="120" width="3" height="3"/><rect x="139" y="126" width="3" height="3"/><rect x="147" y="128" width="3" height="3"/><rect x="152" y="124" width="3" height="3"/></g>
+        <circle class="led" id="led" cx="163" cy="134" r="2.4"/>
+      </g>
+    </svg>
+    <div class="bike-ui">
+      <button type="button" class="button" id="unlock" aria-pressed="false">Scan to unlock</button>
+      <p class="bike-status" id="bike-status" role="status" aria-live="polite">Locked. The code is on the lock above the back wheel.</p>
+    </div>
+  </figure>
+</article>
+
+  <div class="systems">
+    <article class="sys" aria-labelledby="lms-h">
+      <h3 id="lms-h" translate="no">Gnepal LMS</h3>
+      <p class="state">Live, province rollouts ahead</p>
+      <p>A learning platform for a federal Nepal. Each province gets its own space on one shared foundation, with its own courses and cohorts, and reporting for the people who run them.</p>
+      <a class="textlink" href="#contact" data-topic="Learning platform">Ask about the LMS</a>
+    </article>
+    <article class="sys" aria-labelledby="queue-h">
+      <h3 id="queue-h">Queuing system</h3>
+      <p class="state">In development</p>
+      <p>A fair queue at a government counter: a token, a live display, and an SMS when your turn is close, so people can wait somewhere other than the line.</p>
+      <a class="textlink" href="#contact" data-topic="Government enquiry">Talk to us about your office</a>
+    </article>
+  </div>
+</section>
+
+<!-- ============ ventures ============ -->
+<section class="ventures" id="ventures" aria-labelledby="ventures-h">
+  <div class="ventures-head">
+    <h2 id="ventures-h">Ventures</h2>
+    <p class="tagline"><span lang="ne">एक अभिभावक । अनेक उद्यम ।</span> One parent company, many ventures.</p>
+  </div>
+
+  <article class="v v-robotics" aria-labelledby="v1-h">
+    <h3 id="v1-h" translate="no">G.&nbsp;Robotics</h3>
+    <p class="say">STEM, robotics, drones and AI for schools and students.</p>
+    <p>The school programme and the lab courses on this page run under G.&nbsp;Robotics.</p>
+    <p class="v-links"><a href="https://grobotics.gnepal.org/" rel="noopener">grobotics.gnepal.org</a> <a href="https://www.instagram.com/grobotics071/" rel="noopener">Instagram @grobotics071</a></p>
+  </article>
+
+  <article class="v v-kayam" aria-labelledby="v2-h">
+    <h3 id="v2-h" translate="no">Kayam Studios</h3>
+    <p class="say">Our media house: video, stories and production for brands and institutions.</p>
+    <a class="textlink" href="#contact" data-topic="Kayam Studios">Talk to Kayam</a>
+    <div class="ttt">
+      <h4><span translate="no">Tech Talk Tea</span> <span class="soon">Coming soon</span></h4>
+      <p>Our podcast: conversations about technology in Nepal, over a cup of tea.</p>
+      <a class="textlink" href="mailto:contact.gnepal@gmail.com?subject=Tech%20Talk%20Tea%3A%20tell%20me%20when%20it%20is%20out">Email us to hear when it is out</a>
+    </div>
+  </article>
+
+  <article class="v v-prep" aria-labelledby="v3-h">
+    <h3 id="v3-h" translate="no">PrepEasy</h3>
+    <p class="say">For engineers sitting the Nepal Engineering Council licence exam.</p>
+    <p>Practice questions, timed mock tests, and feedback on where you lose marks.</p>
+    <div class="quiz" id="quiz">
+      <p class="q"><span>Try one, from the electrical side.</span> A 4-pole induction motor runs on a 50&nbsp;Hz supply. What is its synchronous speed?</p>
+      <div class="opts" role="group" aria-label="Answers">
+        <button type="button" data-ok="0">750 rpm</button>
+        <button type="button" data-ok="0">1,000 rpm</button>
+        <button type="button" data-ok="1">1,500 rpm</button>
+        <button type="button" data-ok="0">3,000 rpm</button>
+      </div>
+      <p class="verdict" id="verdict" aria-live="polite"></p>
+    </div>
+    <a class="textlink" href="#contact" data-topic="PrepEasy">Ask about PrepEasy</a>
+  </article>
+</section>
+
+<!-- ============ contact ============ -->
+<section class="contact" id="contact" aria-labelledby="contact-h">
+  <div class="contact-text">
+    <h2 id="contact-h">Tell us what you need</h2>
+    <p class="say">A span to string, a site to map, a class for your school, a learning platform for your province, or something we have not thought of yet. We reply within two working days.</p>
+  </div>
+
+  <form class="ask" id="ask" novalidate>
+    <fieldset class="topics">
+      <legend>It is about</legend>
+      <label><input type="radio" name="topic" value="Drone stringing"><span>Drone stringing</span></label>
+      <label><input type="radio" name="topic" value="Mapping and survey"><span>Mapping and survey</span></label>
+      <label><input type="radio" name="topic" value="School programme"><span>School programme</span></label>
+      <label><input type="radio" name="topic" value="Lab classes"><span>Lab classes</span></label>
+      <label><input type="radio" name="topic" value="Kayam Studios"><span>Kayam Studios</span></label>
+      <label><input type="radio" name="topic" value="PrepEasy"><span>PrepEasy</span></label>
+      <label><input type="radio" name="topic" value="Learning platform"><span>Learning platform</span></label>
+      <label><input type="radio" name="topic" value="Government enquiry"><span>Government enquiry</span></label>
+      <label><input type="radio" name="topic" value="Work with us"><span>Work with us</span></label>
+      <label><input type="radio" name="topic" value="Something else" checked><span>Something else</span></label>
+    </fieldset>
+    <div class="fields">
+      <label for="f-name">Your name</label>
+      <input id="f-name" name="name" autocomplete="name">
+      <label for="f-reach">Phone or email</label>
+      <input id="f-reach" name="reach" autocomplete="email" spellcheck="false">
+      <label for="f-msg">What you need</label>
+      <textarea id="f-msg" name="message" rows="5" required aria-describedby="f-error"></textarea>
+      <p class="error" id="f-error" aria-live="polite"></p>
+    </div>
+    <div class="send">
+      <button type="submit" class="button">Write the email</button>
+      <button type="button" class="textbutton" id="gmail">Use Gmail in the browser instead</button>
+    </div>
+    <p class="formnote">Your email app, or Gmail, opens with this message filled in. Nothing is sent until you press send there.</p>
+  </form>
+
+  <address class="where">
+    <div><h3>Lab and office</h3><p>Ward No. 10, Tri Ratna Marg<br>Buddhanagar, Kathmandu</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Tri%20Ratna%20Marg%2C%20Buddhanagar%2C%20Kathmandu" rel="noopener">Open in Google Maps</a></div>
+    <div><h3>Phone</h3><a href="tel:+9779845698805">+977 984-5698805</a></div>
+    <div><h3>Email</h3><a href="mailto:contact.gnepal@gmail.com">contact.gnepal@gmail.com</a></div>
+    <div class="elsewhere"><h3>Elsewhere</h3><a href="https://www.linkedin.com/company/gnepal" rel="noopener">LinkedIn</a> <a href="https://www.instagram.com/grobotics071/" rel="noopener">Instagram</a></div>
+    <div class="careers"><h3>Work with us</h3><p>We hire engineers, teachers, researchers and operators. Tell us what you have built and what you want to work on.</p><a href="#contact" data-topic="Work with us">Write to us</a></div>
+  </address>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p class="foot-name"><img src="assets/logo-mark-96.png" width="28" height="28" alt=""> G. Nepal Pvt. Ltd. Engineering the future.</p>
+  <p>&copy; 2026 G. Nepal Pvt. Ltd.</p>
+  <p class="credits">Ground profile: SRTM 30&nbsp;m elevations through OpenTopoData. Type: Anek by Ek Type.</p>
+</footer>
+
+<script src="js/valley.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
