@@ -14,13 +14,18 @@
 <meta property="og:url" content="https://kesuj.github.io/gnepal/drones/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://kesuj.github.io/gnepal/drones/">
-<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/logo.svg?v=a036c05c" type="image/svg+xml">
 <link rel="icon" href="../assets/icon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../assets/icon-180.png">
 <link rel="manifest" href="../assets/site.webmanifest">
 <link rel="preload" href="../assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../css/site.css">
-<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="../css/site.css?v=5e9b857f">
+<script>(function(d,r){var m;r.classList.add('js');window.__site={photosAgain:0,photosLost:0};try{m=localStorage.getItem('motion')}catch(e){}
+if(m?m==='off':window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)r.classList.add('still');
+function again(u,n){return u.replace(/\.(avif|jpg|webp|svg)(\?[^\s,]*)?/g,'.$1?try='+n)}
+d.addEventListener('error',function(e){var i=e.target,n;if(!i||i.tagName!=='IMG')return;n=i._n=(i._n||0)+1;if(n>5){window.__site.photosLost++;return}window.__site.photosAgain++;
+setTimeout(function(){var p=i.parentNode,s,k;if(p&&p.tagName==='PICTURE')for(s=p.getElementsByTagName('source'),k=s.length-1;k>=0;k--){if(n>1&&s[k].type==='image/avif')p.removeChild(s[k]);else s[k].srcset=again(s[k].srcset,n)}
+if(i.srcset)i.srcset=again(i.srcset,n);i.src=again(i.getAttribute('src'),n)},n<3?350*n:1500*n)},true)})(document,document.documentElement)</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"G. Nepal Pvt. Ltd.","url":"https://gnepal.org/","slogan":"Engineering the Future","telephone":"+977-984-5698805","email":"contact.gnepal@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Tri Ratna Marg, Buddhanagar-10","addressLocality":"Kathmandu","addressCountry":"NP"},"sameAs":["https://gnepal.org/"]}</script>
 </head>
 <body class="p-drones" data-first="dark">
@@ -49,26 +54,26 @@
 </header>
 <main id="main">
 <section class="full" data-tone="dark" aria-labelledby="d-h">
-<picture><source media="(max-aspect-ratio: 4/5)" type="image/avif" srcset="../assets/img/studio-p-720.avif 720w, ../assets/img/studio-p-1300.avif 1300w" sizes="100vw"><source media="(max-aspect-ratio: 4/5)" srcset="../assets/img/studio-p-720.jpg 720w, ../assets/img/studio-p-1300.jpg 1300w" sizes="100vw"><source type="image/avif" srcset="../assets/img/studio-960.avif 960w, ../assets/img/studio-1600.avif 1600w, ../assets/img/studio-2560.avif 2560w" sizes="100vw"><img src="../assets/img/studio-1600.jpg" srcset="../assets/img/studio-960.jpg 960w, ../assets/img/studio-1600.jpg 1600w, ../assets/img/studio-2560.jpg 2560w" sizes="100vw" width="2560" height="1440" alt="The G. Nepal hexacopter in a dark studio, its white shell lit from above and its arms edged in green light" fetchpriority="high" style="object-position:50% 60%"></picture>
+<picture><source media="(max-aspect-ratio: 4/5)" type="image/avif" srcset="../assets/img/studio-p-720.avif 720w, ../assets/img/studio-p-1300.avif 1300w" sizes="100vw"><source media="(max-aspect-ratio: 4/5)" srcset="../assets/img/studio-p-720.jpg 720w, ../assets/img/studio-p-1300.jpg 1300w" sizes="100vw"><source type="image/avif" srcset="../assets/img/studio-960.avif 960w, ../assets/img/studio-1600.avif 1600w, ../assets/img/studio-2560.avif 2560w" sizes="100vw"><img src="../assets/img/studio-1600.jpg" srcset="../assets/img/studio-960.jpg 960w, ../assets/img/studio-1600.jpg 1600w, ../assets/img/studio-2560.jpg 2560w" sizes="100vw" width="2560" height="1440" alt="The G. Nepal hexacopter in a dark studio, its white shell lit from above and its arms edged in green light" class="pic" fetchpriority="high" style="--w:url(data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAwCdASoWAAwAPrFGnUmnI6KhMAgA4BYJYwAAW+msy9uAj+YOoAD++ch3ZSKWJ4jOzR6Xp9HuZZcsN5OHvY6S34AAAA==);--t:url(data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwBACdASoWABwAPrFOoEwnJCMiKAqo4BYJZQAALnikp660OX62WY8KkH37lu2ZLWAA/vkpzDl8w6V/5qnvHcu/KH6k71doeZgRjtiCIBLgZi3zxGJoYQA/zCe1LJllmt/LHbagAAA=);object-position:50% 60%;background-position:50% 60%"></picture>
 <div class="full-in">
 <h1 class="t-xl" id="d-h">Drones</h1>
 <p class="lead">Aircraft we build and repair ourselves, flown by our own pilots.</p>
 <div class="acts"><a class="btn" href="#stringing">Power-line stringing</a><a class="btn quiet" href="#mapping">Mapping and survey</a></div>
 </div>
 </section>
-<section class="spin" data-spin="../assets/spin/" data-frames="48" aria-labelledby="spin-h">
+<section class="spin" data-spin="../assets/spin/" data-large="round.bin" data-small="round-s.bin" aria-labelledby="spin-h">
 <div class="spin-head">
 <h2 class="t-m" id="spin-h">Turn it round</h2>
 <p class="lead">Drag the aircraft, or use the slider.</p>
 </div>
 <div class="spin-stage">
 <canvas aria-hidden="true"></canvas>
-<img src="../assets/spin/000.webp" width="1500" height="788" draggable="false" alt="The hexacopter on a pale studio floor, seen from the front">
+<img src="../assets/spin/first.webp?v=0ed8473c" width="1500" height="788" draggable="false" alt="The hexacopter on a pale studio floor, seen from the front">
 </div>
 <div class="spin-ui"><input type="range" min="0" max="47" value="0" aria-label="Turn the aircraft"></div>
 </section>
 <section class="full" data-tone="dark" aria-labelledby="real-h">
-<picture><source type="image/avif" srcset="../assets/img/bench-960.avif 960w, ../assets/img/bench-1600.avif 1600w, ../assets/img/bench-2560.avif 2560w" sizes="100vw"><img src="../assets/img/bench-1600.jpg" srcset="../assets/img/bench-960.jpg 960w, ../assets/img/bench-1600.jpg 1600w, ../assets/img/bench-2560.jpg 2560w" sizes="100vw" width="2560" height="1440" alt="A boy at a wooden lab bench looks across at the white-shelled hexacopter" loading="lazy" decoding="async" style="object-position:50% 30%"></picture>
+<picture><source type="image/avif" srcset="../assets/img/bench-960.avif 960w, ../assets/img/bench-1600.avif 1600w, ../assets/img/bench-2560.avif 2560w" sizes="100vw"><img src="../assets/img/bench-1600.jpg" srcset="../assets/img/bench-960.jpg 960w, ../assets/img/bench-1600.jpg 1600w, ../assets/img/bench-2560.jpg 2560w" sizes="100vw" width="2560" height="1440" alt="A boy at a wooden lab bench looks across at the white-shelled hexacopter" class="pic" loading="lazy" decoding="async" style="--w:url(data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwBACdASoWAAwAPrFKnkonJCKhsAgA4BYJZQC7MoADQIv9FvW4kvsXbCAA/vbpcEVNqYk3LJgjqBW9rCMW0HeWOCyo/pHYASfFBtQk3SCX2qmI0bzs8q+qLlSiL51gAAA=);object-position:50% 30%;background-position:50% 30%"></picture>
 <div class="full-in">
 <h2 class="t-l" id="real-h">The real one, on our bench</h2>
 <p class="lead">The pictures above are a 3D model of this aircraft, with our logo added. We assemble, repair and fly our own hexacopters and quadcopters, and print the cases, mounts and parts ourselves.</p>
@@ -79,7 +84,7 @@
 <h2 class="t-l" id="str-h">Power-line stringing</h2>
 <p class="lead">Over a river, a gorge or a road, a crew would carry the first rope down one slope and up the other. We fly it across: a few hours of flying in place of days of walking. Each line then pulls through the next, heavier one.</p>
 </div>
-<picture><source type="image/avif" srcset="../assets/img/cables-960.avif 960w, ../assets/img/cables-1600.avif 1600w, ../assets/img/cables-2560.avif 2560w" sizes="100vw"><img src="../assets/img/cables-1600.jpg" srcset="../assets/img/cables-960.jpg 960w, ../assets/img/cables-1600.jpg 1600w, ../assets/img/cables-2560.jpg 2560w" sizes="100vw" width="2560" height="1088" alt="Four lines side by side on black: a thin green pilot line, a braided rope, a twisted steel rope and a thick stranded aluminium conductor" loading="lazy" decoding="async"></picture>
+<picture><source type="image/avif" srcset="../assets/img/cables-960.avif 960w, ../assets/img/cables-1600.avif 1600w, ../assets/img/cables-2560.avif 2560w" sizes="100vw"><img src="../assets/img/cables-1600.jpg" srcset="../assets/img/cables-960.jpg 960w, ../assets/img/cables-1600.jpg 1600w, ../assets/img/cables-2560.jpg 2560w" sizes="100vw" width="2560" height="1088" alt="Four lines side by side on black: a thin green pilot line, a braided rope, a twisted steel rope and a thick stranded aluminium conductor" class="pic" loading="lazy" decoding="async" style="--w:url(data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACQAwCdASoWAAkAPrFSoEqnJSMhsAgA4BYJaQAAUqqtqJb33ngoAP74eYIz0H2FTkeUBQxXxxWHc//7usBS1mulI0Au2frEIAA=)"></picture>
 <ol>
 <li><b>Pilot line</b><span>Flown from tower to tower and laid in the stringing pulleys. Light enough to carry, strong enough to pull.</span></li>
 <li><b>Pilot rope</b><span>Pulled through by the pilot line.</span></li>
@@ -98,7 +103,7 @@
 </div>
 </section>
 <section class="wide" aria-label="On the field">
-<figure><picture><source media="(max-aspect-ratio: 4/5)" type="image/avif" srcset="../assets/img/field-p-720.avif 720w, ../assets/img/field-p-1300.avif 1300w" sizes="100vw"><source media="(max-aspect-ratio: 4/5)" srcset="../assets/img/field-p-720.jpg 720w, ../assets/img/field-p-1300.jpg 1300w" sizes="100vw"><source type="image/avif" srcset="../assets/img/field-960.avif 960w, ../assets/img/field-1600.avif 1600w, ../assets/img/field-2560.avif 2560w" sizes="100vw"><img src="../assets/img/field-1600.jpg" srcset="../assets/img/field-960.jpg 960w, ../assets/img/field-1600.jpg 1600w, ../assets/img/field-2560.jpg 2560w" sizes="100vw" width="2560" height="1440" alt="Our open-frame hexacopter and a smaller quadcopter on a grass field, with an open laptop between them" loading="lazy" decoding="async"></picture><figcaption>Two of our aircraft on the field, with the laptop that sets them up.</figcaption></figure>
+<figure><picture><source media="(max-aspect-ratio: 4/5)" type="image/avif" srcset="../assets/img/field-p-720.avif 720w, ../assets/img/field-p-1300.avif 1300w" sizes="100vw"><source media="(max-aspect-ratio: 4/5)" srcset="../assets/img/field-p-720.jpg 720w, ../assets/img/field-p-1300.jpg 1300w" sizes="100vw"><source type="image/avif" srcset="../assets/img/field-960.avif 960w, ../assets/img/field-1600.avif 1600w, ../assets/img/field-2560.avif 2560w" sizes="100vw"><img src="../assets/img/field-1600.jpg" srcset="../assets/img/field-960.jpg 960w, ../assets/img/field-1600.jpg 1600w, ../assets/img/field-2560.jpg 2560w" sizes="100vw" width="2560" height="1440" alt="Our open-frame hexacopter and a smaller quadcopter on a grass field, with an open laptop between them" class="pic" loading="lazy" decoding="async" style="--w:url(data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAwCdASoWAAwAPrFGnUmnI6KhMAgA4BYJQBOgA9DqUdWkAEGm+wAA/dJFwWCUZyag0ftJ9fcsFuWecwxb6LiRrErfAhAA);--t:url(data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACQAwCdASoWAA8APrFGnUmnI6KhMAgA4BYJYgCdABt43rmqkSJgAP3SRKTJaswulyvHAza/nDeQdKoo/Wh+MjSMbKZzkL7aDsIAAA==)"></picture><figcaption>Two of our aircraft on the field, with the laptop that sets them up.</figcaption></figure>
 </section>
 <section class="pad" id="mapping" aria-labelledby="map-h">
 <div class="split">
@@ -139,9 +144,10 @@
 <div class="foot-end">
 <p>&copy; 2026 G. Nepal Pvt. Ltd.</p>
 <p lang="ne">एक अभिभावक । अनेक उद्यम ।</p>
+<button type="button" class="motion" hidden>Animations: <b>on</b></button>
 <details><summary>About the pictures</summary><p>The aircraft on this site is a 3D model of our own hexacopter, with our logo added to the shell. The opening film places it over footage of the Annapurna range by Nishess Shakya. In the gorge near Ghandruk, photographed by Sherine, the aircraft, the line and the towers are added. Both are from Pexels. The keyboard, the cables, the bicycle, the bookshelf, the ticket, the phone and the map of Nepal are drawings. The people, the lab, the machines, the aircraft on the field and the Trishuli orthophoto are our own; some pictures are straightened or cleaned up.</p></details>
 </div>
 </footer>
-<script src="../js/site.js" defer></script>
+<script src="../js/site.js?v=4481ec1a" data-check="../js/check.js?v=ce137415" defer></script>
 </body>
 </html>

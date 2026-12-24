@@ -14,14 +14,19 @@
 <meta property="og:url" content="https://kesuj.github.io/gnepal/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://kesuj.github.io/gnepal/">
-<link rel="icon" href="./assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="./assets/logo.svg?v=a036c05c" type="image/svg+xml">
 <link rel="icon" href="./assets/icon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="./assets/icon-180.png">
 <link rel="manifest" href="./assets/site.webmanifest">
 <link rel="preload" href="./assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" type="image/avif" href="./assets/img/film-1920.avif" media="(min-aspect-ratio: 4/5)" fetchpriority="high"><link rel="preload" as="image" type="image/avif" href="./assets/img/film-p-1080.avif" media="(max-aspect-ratio: 4/5)" fetchpriority="high">
-<link rel="stylesheet" href="./css/site.css">
-<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="./css/site.css?v=5e9b857f">
+<script>(function(d,r){var m;r.classList.add('js');window.__site={photosAgain:0,photosLost:0};try{m=localStorage.getItem('motion')}catch(e){}
+if(m?m==='off':window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)r.classList.add('still');
+function again(u,n){return u.replace(/\.(avif|jpg|webp|svg)(\?[^\s,]*)?/g,'.$1?try='+n)}
+d.addEventListener('error',function(e){var i=e.target,n;if(!i||i.tagName!=='IMG')return;n=i._n=(i._n||0)+1;if(n>5){window.__site.photosLost++;return}window.__site.photosAgain++;
+setTimeout(function(){var p=i.parentNode,s,k;if(p&&p.tagName==='PICTURE')for(s=p.getElementsByTagName('source'),k=s.length-1;k>=0;k--){if(n>1&&s[k].type==='image/avif')p.removeChild(s[k]);else s[k].srcset=again(s[k].srcset,n)}
+if(i.srcset)i.srcset=again(i.srcset,n);i.src=again(i.getAttribute('src'),n)},n<3?350*n:1500*n)},true)})(document,document.documentElement)</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"G. Nepal Pvt. Ltd.","url":"https://gnepal.org/","slogan":"Engineering the Future","telephone":"+977-984-5698805","email":"contact.gnepal@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Tri Ratna Marg, Buddhanagar-10","addressLocality":"Kathmandu","addressCountry":"NP"},"sameAs":["https://gnepal.org/"]}</script>
 </head>
 <body class="p-index" data-first="dark">
@@ -51,8 +56,8 @@
 <main id="main">
 <section class="open" data-tone="dark" aria-labelledby="open-h">
 <div class="open-film" data-film>
-<picture><source media="(max-aspect-ratio: 4/5)" type="image/avif" srcset="./assets/img/film-p-720.avif 720w, ./assets/img/film-p-1080.avif 1080w" sizes="100vw"><source media="(max-aspect-ratio: 4/5)" srcset="./assets/img/film-p-720.jpg 720w, ./assets/img/film-p-1080.jpg 1080w" sizes="100vw"><source type="image/avif" srcset="./assets/img/film-960.avif 960w, ./assets/img/film-1600.avif 1600w, ./assets/img/film-1920.avif 1920w" sizes="100vw"><img src="./assets/img/film-1600.jpg" srcset="./assets/img/film-960.jpg 960w, ./assets/img/film-1600.jpg 1600w, ./assets/img/film-1920.jpg 1920w" sizes="100vw" width="1920" height="1080" alt="A white, six-armed drone with the G. Nepal logo hovers over a valley at dawn, below the sunlit peak of Machhapuchhre" fetchpriority="high"></picture>
-<video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" data-wide="assets/film.mp4" data-tall="assets/film-p.mp4"></video>
+<picture><source media="(max-aspect-ratio: 4/5)" type="image/avif" srcset="./assets/img/film-p-720.avif 720w, ./assets/img/film-p-1080.avif 1080w" sizes="100vw"><source media="(max-aspect-ratio: 4/5)" srcset="./assets/img/film-p-720.jpg 720w, ./assets/img/film-p-1080.jpg 1080w" sizes="100vw"><source type="image/avif" srcset="./assets/img/film-960.avif 960w, ./assets/img/film-1600.avif 1600w, ./assets/img/film-1920.avif 1920w" sizes="100vw"><img src="./assets/img/film-1600.jpg" srcset="./assets/img/film-960.jpg 960w, ./assets/img/film-1600.jpg 1600w, ./assets/img/film-1920.jpg 1920w" sizes="100vw" width="1920" height="1080" alt="A white, six-armed drone with the G. Nepal logo hovers over a valley at dawn, below the sunlit peak of Machhapuchhre" class="pic" fetchpriority="high" style="--w:url(data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAwCdASoWAAwAPrFSoEqnJSMhsAgA4BYJZwC7ACHaXs6RQ90OILoAAPqHqBOj20KBTcfDlC4g9jBRvDqcfXp+1HhdEhLpfpAAAA==);--t:url(data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADQBACdASoWACcAPqFAmEmmI6KhNUgAwBQJZQC7M8fD7b0Bxayf47nsueQeTSINwAD+nspKFQf1YdvjlRRcscNt8HjUo45mKtmR5hY+q/PQwKcJAUs9BD/po7amiTFib8Sys2yAqWr2qoyvfYvQwawGgAA=)"></picture>
+<video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" data-wide="assets/film.mp4?v=8c6f6344" data-wide-small="assets/film-m.mp4?v=7906f896" data-tall="assets/film-p.mp4?v=fc01797a" data-tall-small="assets/film-s.mp4?v=63fd22e0"></video>
 </div>
 <div class="open-in">
 <h1 class="t-xl" id="open-h">Engineering the future</h1>
@@ -63,6 +68,7 @@
 <button type="button" class="film-btn" hidden aria-label="Pause the film"><svg class="i-pause" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1h3.4v12H2zM8.6 1H12v12H8.6z"/></svg><svg class="i-play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 .8v12.4L12.6 7z"/></svg></button>
 <p><span class="long">Our hexacopter, as a 3D model over real footage of the Annapurna range.</span><span class="short">3D model over real footage</span></p>
 </div>
+<p class="film-off">Your device asks for less motion, so this page is still. <button type="button" class="go" data-motion="on">Turn animations on</button></p>
 </div>
 </div>
 </section>
@@ -72,11 +78,12 @@
 <a class="go lead" href="research/">How we work</a>
 </div>
 </section>
-<section class="machine" data-tone="dark" data-machine="assets/seq/" data-frames="80" data-labels="assets/seq/labels.json" aria-labelledby="machine-h">
+<section class="machine" data-tone="dark" data-machine="assets/seq/" data-large="parts.bin" data-small="parts-s.bin" data-labels="assets/seq/labels.json?v=88129f03" aria-labelledby="machine-h">
 <div class="machine-pin">
 <div class="machine-stage">
 <canvas aria-hidden="true"></canvas>
-<img class="machine-still" src="assets/seq/l/046.webp" width="1600" height="900" loading="lazy" alt="Our hexacopter taken apart in mid-air: white shell, flight controller, plates, six arms with motors and propellers, battery and cradle">
+<img class="machine-first" src="assets/seq/first.webp?v=3f841b23" width="1200" height="675" loading="lazy" alt="">
+<img class="machine-still" src="assets/seq/apart.webp?v=a4d31505" width="1600" height="900" loading="lazy" alt="Our hexacopter taken apart in mid-air: white shell, flight controller, plates, six arms with motors and propellers, battery and cradle">
 <div class="parts" aria-label="The parts of the hexacopter">
 <svg aria-hidden="true"></svg>
 <p class="part right" data-part="radio"><b>GPS and radio</b></p>
@@ -92,14 +99,15 @@
 <h2 class="t-l" id="machine-h">We build what we fly</h2>
 <p class="lead">Our own hexacopter, from our lab in Buddhanagar, shown as a 3D model.</p>
 </div>
+<label class="machine-hand"><span>Together</span><input type="range" min="0" max="100" value="100" aria-label="Take the aircraft apart"><span>Apart</span></label>
 <div class="machine-end">
 <p class="lead">Six arms, one shell. We build it, repair it and fly it ourselves.</p>
 <a class="btn" href="drones/">See the aircraft</a>
 </div>
 </div>
 </section>
-<section class="full" data-tone="dark" aria-labelledby="line-h">
-<picture><source media="(max-aspect-ratio: 4/5)" type="image/avif" srcset="./assets/img/line-p-720.avif 720w, ./assets/img/line-p-1300.avif 1300w" sizes="100vw"><source media="(max-aspect-ratio: 4/5)" srcset="./assets/img/line-p-720.jpg 720w, ./assets/img/line-p-1300.jpg 1300w" sizes="100vw"><source type="image/avif" srcset="./assets/img/line-960.avif 960w, ./assets/img/line-1600.avif 1600w, ./assets/img/line-2560.avif 2560w" sizes="100vw"><img src="./assets/img/line-1600.jpg" srcset="./assets/img/line-960.jpg 960w, ./assets/img/line-1600.jpg 1600w, ./assets/img/line-2560.jpg 2560w" sizes="100vw" width="2560" height="1440" alt="The hexacopter crosses a deep green gorge, trailing a bright pilot line from a transmission tower on the far ridge" loading="lazy" decoding="async" style="object-position:66% 50%"></picture>
+<section class="full with-cap" data-tone="dark" aria-labelledby="line-h">
+<picture><source media="(max-aspect-ratio: 4/5)" type="image/avif" srcset="./assets/img/line-p-720.avif 720w, ./assets/img/line-p-1300.avif 1300w" sizes="100vw"><source media="(max-aspect-ratio: 4/5)" srcset="./assets/img/line-p-720.jpg 720w, ./assets/img/line-p-1300.jpg 1300w" sizes="100vw"><source type="image/avif" srcset="./assets/img/line-960.avif 960w, ./assets/img/line-1600.avif 1600w, ./assets/img/line-2560.avif 2560w" sizes="100vw"><img src="./assets/img/line-1600.jpg" srcset="./assets/img/line-960.jpg 960w, ./assets/img/line-1600.jpg 1600w, ./assets/img/line-2560.jpg 2560w" sizes="100vw" width="2560" height="1440" alt="The hexacopter crosses a deep green gorge, trailing a bright pilot line from a transmission tower on the far ridge" class="pic" loading="lazy" decoding="async" style="--w:url(data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwBACdASoWAAwAPrFKoEonJCMhsAgA4BYJQBOmUABsLpw+sWytZDWCpaAAziw4ZCz4YQTeO1hhVVLMBTcj6/C6FqRJsphUU1X7beoUbSmBfb6QAAA=);--t:url(data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAABwBQCdASoWABwAPp1EmEmlpCKhN/qoALATiWMAxQqEgpgpMGzCSBK3GeJRUYzbbD0Q2fuAAP7exoIBD/29jcg/a3+2Gz7EO/Ooaip4kPF0MTE9AKptxe8enU6rXBCRt/PqbZqB/b33HSTdl6wxQAAA);object-position:66% 50%;background-position:66% 50%"></picture>
 <div class="full-in">
 <h2 class="t-l" id="line-h">The first line across</h2>
 <p class="lead">Before a power line can cross a gorge, someone has to carry the first rope over. We&nbsp;fly&nbsp;it.</p>
@@ -114,12 +122,12 @@
 <a class="btn" href="rasuwa/">See the survey</a>
 </div>
 <figure class="map">
-<img src="assets/img/ortho-trishuli-bidur.webp" width="1068" height="927" loading="lazy" alt="Orthophoto of the Trishuli at Bidur: a brown river between wide grey banks of sediment, a winding road on the west bank, houses and fields on the east">
+<img src="assets/img/ortho-trishuli-bidur.webp?v=898e7fcd" width="1068" height="927" loading="lazy" alt="Orthophoto of the Trishuli at Bidur: a brown river between wide grey banks of sediment, a winding road on the west bank, houses and fields on the east">
 <figcaption>The Trishuli riverbed at Bidur, Nuwakot, downstream of Rasuwa. Our orthophoto, 28 August 2026.</figcaption>
 </figure>
 </section>
 <section class="show dark to-right" data-tone="dark" aria-labelledby="prov-h" style="--top:#000;--ar:1.25;--py:78%">
-<picture><source media="(max-aspect-ratio: 4/5)" type="image/avif" srcset="./assets/img/provinces-p-720.avif 720w, ./assets/img/provinces-p-1300.avif 1300w" sizes="100vw"><source media="(max-aspect-ratio: 4/5)" srcset="./assets/img/provinces-p-720.jpg 720w, ./assets/img/provinces-p-1300.jpg 1300w" sizes="100vw"><source type="image/avif" srcset="./assets/img/provinces-960.avif 960w, ./assets/img/provinces-1600.avif 1600w, ./assets/img/provinces-2560.avif 2560w" sizes="100vw"><img src="./assets/img/provinces-1600.jpg" srcset="./assets/img/provinces-960.jpg 960w, ./assets/img/provinces-1600.jpg 1600w, ./assets/img/provinces-2560.jpg 2560w" sizes="100vw" width="2560" height="1440" alt="Nepal as seven raised white blocks, one for each province, with green light in the gaps between them" loading="lazy" decoding="async"></picture>
+<picture><source media="(max-aspect-ratio: 4/5)" type="image/avif" srcset="./assets/img/provinces-p-720.avif 720w, ./assets/img/provinces-p-1300.avif 1300w" sizes="100vw"><source media="(max-aspect-ratio: 4/5)" srcset="./assets/img/provinces-p-720.jpg 720w, ./assets/img/provinces-p-1300.jpg 1300w" sizes="100vw"><source type="image/avif" srcset="./assets/img/provinces-960.avif 960w, ./assets/img/provinces-1600.avif 1600w, ./assets/img/provinces-2560.avif 2560w" sizes="100vw"><img src="./assets/img/provinces-1600.jpg" srcset="./assets/img/provinces-960.jpg 960w, ./assets/img/provinces-1600.jpg 1600w, ./assets/img/provinces-2560.jpg 2560w" sizes="100vw" width="2560" height="1440" alt="Nepal as seven raised white blocks, one for each province, with green light in the gaps between them" class="pic" loading="lazy" decoding="async" style="--w:url(data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAwCdASoWAAwAPrFIoEonJCMhsAgA4BYJZwAAUqpFOCUQ7uMJ0PgA/vXaONltN31zp4F8y3fCabLv29W2jM7/I7yR1mdXgzhFcAAA);--t:url(data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACQBACdASoWABwAPpk8l0mlo6IhN+gAsBMJZwAAiOY70A/05jLyUogoSOcVKkAA/vtlsjp+XgdNfh9fy8DpIhd2prVgyANR8a0NeXzVp+wcYxQAAAA=)"></picture>
 <div class="show-in">
 <h2 class="t-m wide-h" id="prov-h">Seven provinces, one&nbsp;foundation</h2>
 <p class="lead">Gnepal LMS is a learning platform designed for a federal Nepal, where each province is its own world.</p>
@@ -128,7 +136,7 @@
 </section>
 <section class="two" aria-label="Systems for public life">
 <a class="tile pale" href="systems/#bicycles">
-<picture><source type="image/avif" srcset="./assets/img/cycle-720.avif 720w, ./assets/img/cycle-1300.avif 1300w" sizes="(max-width: 719px) 100vw, 50vw"><img src="./assets/img/cycle-1300.jpg" srcset="./assets/img/cycle-720.jpg 720w, ./assets/img/cycle-1300.jpg 1300w" sizes="(max-width: 719px) 100vw, 50vw" width="1300" height="1500" alt="A white city bicycle with a QR code on its lock, on a pale studio ground" loading="lazy" decoding="async" style="object-position:50% 100%"></picture>
+<picture><source type="image/avif" srcset="./assets/img/cycle-720.avif 720w, ./assets/img/cycle-1300.avif 1300w" sizes="(max-width: 719px) 100vw, 50vw"><img src="./assets/img/cycle-1300.jpg" srcset="./assets/img/cycle-720.jpg 720w, ./assets/img/cycle-1300.jpg 1300w" sizes="(max-width: 719px) 100vw, 50vw" width="1300" height="1500" alt="A white city bicycle with a QR code on its lock, on a pale studio ground" class="pic" loading="lazy" decoding="async" style="--w:url(data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQBQCdASoWABkAPrFOn0onJKKhsBgIAOAWCWkA0Bg0b+J5XIuTogNy+WNygt9kC54AAP7qeHT+rccF2hne/DV4dNfWMSdgieB+ouRGncuksQ4roAA=);object-position:50% 100%;background-position:50% 100%"></picture>
 <div class="tile-in">
 <h2 class="t-m">QR bicycles for Lalitpur</h2>
 <p class="lead">Signed with Nepal Cycle Society. Scan the lock, ride, and park it for the next person.</p>
@@ -136,7 +144,7 @@
 <p class="note">Our drawing of the idea</p>
 </a>
 <a class="tile pale tile-b" href="systems/#queue">
-<picture><source type="image/avif" srcset="./assets/img/token-p-720.avif 720w, ./assets/img/token-p-1300.avif 1300w" sizes="(max-width: 719px) 100vw, 50vw"><img src="./assets/img/token-p-1300.jpg" srcset="./assets/img/token-p-720.jpg 720w, ./assets/img/token-p-1300.jpg 1300w" sizes="(max-width: 719px) 100vw, 50vw" width="1300" height="1625" alt="A paper queue token printed with the number 47 in Nepali and English, leaving a steel dispenser" loading="lazy" decoding="async" style="object-position:60% 86%"></picture>
+<picture><source type="image/avif" srcset="./assets/img/token-p-720.avif 720w, ./assets/img/token-p-1300.avif 1300w" sizes="(max-width: 719px) 100vw, 50vw"><img src="./assets/img/token-p-1300.jpg" srcset="./assets/img/token-p-720.jpg 720w, ./assets/img/token-p-1300.jpg 1300w" sizes="(max-width: 719px) 100vw, 50vw" width="1300" height="1625" alt="A paper queue token printed with the number 47 in Nepali and English, leaving a steel dispenser" class="pic" loading="lazy" decoding="async" style="--w:url(data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACQAwCdASoWABwAPqlEmkmmI6IhMAwAwBUJaQAAhK+1MflAm7PQAP7s+R3VJalminbBin0u87SV56reGXbIjpKaAAA=);object-position:60% 86%;background-position:60% 86%"></picture>
 <div class="tile-in">
 <h2 class="t-m">A fair queue</h2>
 <p class="lead">A token, a live display, and an SMS when your turn is close. Finished, and made for government counters.</p>
@@ -145,7 +153,7 @@
 </a>
 </section>
 <section class="full deep" data-tone="dark" aria-labelledby="school-h">
-<picture><source media="(max-aspect-ratio: 4/5)" type="image/avif" srcset="./assets/img/school-p-720.avif 720w, ./assets/img/school-p-1300.avif 1300w" sizes="100vw"><source media="(max-aspect-ratio: 4/5)" srcset="./assets/img/school-p-720.jpg 720w, ./assets/img/school-p-1300.jpg 1300w" sizes="100vw"><source type="image/avif" srcset="./assets/img/school-960.avif 960w, ./assets/img/school-1600.avif 1600w, ./assets/img/school-2560.avif 2560w" sizes="100vw"><img src="./assets/img/school-1600.jpg" srcset="./assets/img/school-960.jpg 960w, ./assets/img/school-1600.jpg 1600w, ./assets/img/school-2560.jpg 2560w" sizes="100vw" width="2560" height="1440" alt="Three students in school uniform examine a hexacopter airframe they are building beside a classroom window" loading="lazy" decoding="async" style="object-position:60% 40%"></picture>
+<picture><source media="(max-aspect-ratio: 4/5)" type="image/avif" srcset="./assets/img/school-p-720.avif 720w, ./assets/img/school-p-1300.avif 1300w" sizes="100vw"><source media="(max-aspect-ratio: 4/5)" srcset="./assets/img/school-p-720.jpg 720w, ./assets/img/school-p-1300.jpg 1300w" sizes="100vw"><source type="image/avif" srcset="./assets/img/school-960.avif 960w, ./assets/img/school-1600.avif 1600w, ./assets/img/school-2560.avif 2560w" sizes="100vw"><img src="./assets/img/school-1600.jpg" srcset="./assets/img/school-960.jpg 960w, ./assets/img/school-1600.jpg 1600w, ./assets/img/school-2560.jpg 2560w" sizes="100vw" width="2560" height="1440" alt="Three students in school uniform examine a hexacopter airframe they are building beside a classroom window" class="pic" loading="lazy" decoding="async" style="--w:url(data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoWAAwAPrFKoEonJCMhsAgA4BYJZQC7ACG57elmzrB0r2c4kAD+1dyFQ16X7C9l4xjklxa/K2FsSZ+XGet6tdJJUXojlB+DFzqeFPFW+ZrYmMmeDGOKb6AA);--t:url(data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABwBQCdASoWABwAPrFOoksnJCMhqAqo4BYJYwDImBI8yS833DspcCkV5Do8OHMNg4E9kCAAAP7z6yffxegwNXXPBENA6ex0Of9yh0DP91TQqdAN4D6eeGgN1dEZSZLXpYcgwpOgeAgwq0SXkTaasbgZ/XyojwCIynT9mPsam4Xo+hshmY8nVpRgKhTzrkZk1lbB56a+8dJfFAAA);object-position:60% 40%;background-position:60% 40%"></picture>
 <div class="full-in">
 <h2 class="t-l" id="school-h">Robotics, on the timetable</h2>
 <p class="lead">A full school year of robotics, AI and drones for Grades VI to XII, with one instructor for every twelve students.</p>
@@ -161,7 +169,7 @@
 </ul>
 </section>
 <section class="close" data-tone="dark" aria-labelledby="close-h">
-<img class="big" src="assets/logo.svg" width="600" height="600" alt="" loading="lazy">
+<img class="big" src="assets/logo.svg?v=a036c05c" width="600" height="600" alt="" loading="lazy">
 <div class="close-in">
 <h2 class="t-l" id="close-h">What are you working on?</h2>
 <p class="lead">A span to string, a robot to build, a class for your school, software for your office. A person reads every message, and we reply within two working days.</p>
@@ -181,9 +189,10 @@
 <div class="foot-end">
 <p>&copy; 2026 G. Nepal Pvt. Ltd.</p>
 <p lang="ne">एक अभिभावक । अनेक उद्यम ।</p>
+<button type="button" class="motion" hidden>Animations: <b>on</b></button>
 <details><summary>About the pictures</summary><p>The aircraft on this site is a 3D model of our own hexacopter, with our logo added to the shell. The opening film places it over footage of the Annapurna range by Nishess Shakya. In the gorge near Ghandruk, photographed by Sherine, the aircraft, the line and the towers are added. Both are from Pexels. The keyboard, the cables, the bicycle, the bookshelf, the ticket, the phone and the map of Nepal are drawings. The people, the lab, the machines, the aircraft on the field and the Trishuli orthophoto are our own; some pictures are straightened or cleaned up.</p></details>
 </div>
 </footer>
-<script src="./js/site.js" defer></script>
+<script src="./js/site.js?v=4481ec1a" data-check="./js/check.js?v=ce137415" defer></script>
 </body>
 </html>
