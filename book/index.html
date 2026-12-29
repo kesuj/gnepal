@@ -26,7 +26,7 @@ function again(u,n){return u.replace(/\.(avif|jpg|webp|svg)(\?[^\s,]*)?/g,'.$1?t
 d.addEventListener('error',function(e){var i=e.target,n;if(!i||i.tagName!=='IMG')return;n=i._n=(i._n||0)+1;if(n>5){window.__site.photosLost++;return}window.__site.photosAgain++;
 setTimeout(function(){var p=i.parentNode,s,k;if(p&&p.tagName==='PICTURE')for(s=p.getElementsByTagName('source'),k=s.length-1;k>=0;k--){if(n>1&&s[k].type==='image/avif')p.removeChild(s[k]);else s[k].srcset=again(s[k].srcset,n)}
 if(i.srcset)i.srcset=again(i.srcset,n);i.src=again(i.getAttribute('src'),n)},n<3?350*n:1500*n)},true)})(document,document.documentElement)</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"G. Nepal Pvt. Ltd.","url":"https://gnepal.org/","slogan":"Engineering the Future","telephone":"+977-984-5698805","email":"contact.gnepal@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Tri Ratna Marg, Buddhanagar-10","addressLocality":"Kathmandu","addressCountry":"NP"},"geo":{"@type":"GeoCoordinates","latitude":27.6861254,"longitude":85.3280275},"hasMap":"https://maps.app.goo.gl/hK5famLJJbx5Kue67","sameAs":["https://gnepal.org/"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"G. Nepal Pvt. Ltd.","url":"https://gnepal.org/","slogan":"Engineering the Future","telephone":"+977-984-5698805","contactPoint":{"@type":"ContactPoint","telephone":"+977-984-5698805","contactType":"customer service","availableLanguage":["ne","en"]},"email":"contact.gnepal@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Tri Ratna Marg, Buddhanagar-10","addressLocality":"Kathmandu","addressCountry":"NP"},"geo":{"@type":"GeoCoordinates","latitude":27.6861254,"longitude":85.3280275},"hasMap":"https://maps.app.goo.gl/hK5famLJJbx5Kue67","sameAs":["https://gnepal.org/"]}</script>
 </head>
 <body class="p-book" data-first="light">
 <a class="skip" href="#main">Skip to the content</a>
@@ -65,7 +65,7 @@ if(i.srcset)i.srcset=again(i.srcset,n);i.src=again(i.getAttribute('src'),n)},n<3
 <div><h3>Media and marketing</h3><a href="../book/?for=A%20film%20or%20video">A film or video</a><a href="../book/?for=Photography">Photography</a><a href="../book/?for=Marketing%20and%20social%20media">Marketing and social media</a></div>
 <div><h3>Visit</h3><a href="../book/?for=A%20visit%20to%20the%20lab">A visit to the lab</a><a href="../book/?for=A%20meeting%20about%20a%20project">A meeting about a project</a></div>
 </div>
-<p class="small">Not sure? <a class="go" href="../contact/">Write to us</a> or call <a class="go" href="tel:+9779845698805">+977 984-5698805</a>.</p>
+<p class="small">Not sure? <a class="go" href="../contact/">Write to us</a> call <a class="go" href="tel:+9779845698805">+977 984-5698805</a>, or <a class="go" href="https://wa.me/9779845698805" rel="noopener">chat on WhatsApp</a>.</p>
 </div>
 </dialog>
 <main id="main">
@@ -104,14 +104,14 @@ if(i.srcset)i.srcset=again(i.srcset,n);i.src=again(i.getAttribute('src'),n)},n<3
 <div class="all"><label for="f-msg">Anything we should know</label><textarea id="f-msg" name="message" rows="4"></textarea></div>
 </div>
 <p class="err" id="err" aria-live="polite"></p>
-<div class="acts"><button type="submit" class="btn">Send by my email app</button><button type="button" class="btn quiet" id="gmail">Send by Gmail</button></div>
+<div class="acts"><button type="button" class="btn" id="whatsapp">Send by WhatsApp</button><button type="submit" class="btn quiet">Send by my email app</button><button type="button" class="btn quiet" id="gmail">Send by Gmail</button></div>
 <div class="small" style="color:var(--ink-2);max-width:40em">
-<p>Your email opens with the booking filled in. Nothing is sent until you press send there.</p>
+<p>WhatsApp or your email opens with the booking filled in. Nothing is sent until you press send there.</p>
 <div class="sent" id="sent" hidden><p id="said" role="status"></p><button type="button" class="go" id="copy">Copy the booking</button></div>
 </div>
 </form>
 <div class="reach">
-<div><h2>Or call us</h2><a href="tel:+9779845698805">+977 984-5698805</a></div>
+<div><h2>Call or WhatsApp</h2><a href="tel:+9779845698805">+977 984-5698805</a><a class="go" href="https://wa.me/9779845698805" rel="noopener">Chat on WhatsApp</a></div>
 <div><h2>Email</h2><a href="mailto:contact.gnepal@gmail.com" style="overflow-wrap:anywhere">contact.gnepal@gmail.com</a></div>
 <div><h2>Lab and office</h2><p>Tri Ratna Marg<br>Buddhanagar-10, Kathmandu</p><a class="go" href="https://maps.app.goo.gl/hK5famLJJbx5Kue67" rel="noopener">Open in Google Maps</a></div>
 </div>
@@ -124,7 +124,7 @@ if(i.srcset)i.srcset=again(i.srcset,n);i.src=again(i.getAttribute('src'),n)},n<3
 <nav aria-label="What we do"><h2>What we do</h2><a href="../drones/">Drones</a><a href="../drones/#stringing">Power-line stringing</a><a href="../drones/#mapping">Mapping and survey</a><a href="../software/">Software</a><a href="../robotics/#services">Robotics services</a><a href="../robotics/#school">School programme</a></nav>
 <nav aria-label="Projects"><h2>Projects</h2><a href="../systems/#lms" translate="no">Gnepal LMS</a><a href="../systems/#elt" translate="no">EltNepal</a><a href="../systems/#elibrary">E-library</a><a href="../systems/#queue">Queuing System</a><a href="../systems/#bicycles">QR bicycles</a><a href="../systems/#aerial">Aerial Systems</a><a href="../systems/#narojeko-bato" translate="no">Narojeko Bato</a><a href="../rasuwa/">Rasuwa, 2026</a></nav>
 <nav aria-label="Company"><h2>Company</h2><a href="../company/">About G.&nbsp;Nepal</a><a href="../research/">Research</a><a href="../company/#careers">Careers</a><a href="../book/" data-pick>Book a service</a><a href="../contact/">Contact</a></nav>
-<address><h2>Kathmandu</h2><p>Tri Ratna Marg<br>Buddhanagar-10</p><a href="tel:+9779845698805">+977 984-5698805</a><a href="mailto:contact.gnepal@gmail.com">contact.gnepal@gmail.com</a><a href="https://www.instagram.com/grobotics071/" rel="noopener">Instagram</a></address>
+<address><h2>Kathmandu</h2><p>Tri Ratna Marg<br>Buddhanagar-10</p><a href="tel:+9779845698805">+977 984-5698805</a><a href="https://wa.me/9779845698805" rel="noopener">WhatsApp</a><a href="mailto:contact.gnepal@gmail.com">contact.gnepal@gmail.com</a><a href="https://www.instagram.com/grobotics071/" rel="noopener">Instagram</a></address>
 </div>
 <div class="foot-end">
 <p>&copy; 2026 G. Nepal Pvt. Ltd.</p>
@@ -133,6 +133,6 @@ if(i.srcset)i.srcset=again(i.srcset,n);i.src=again(i.getAttribute('src'),n)},n<3
 </div>
 <div class="foot-name" aria-hidden="true"></div>
 </footer>
-<script src="../js/site.js?v=baa6ed7f" data-check="../js/check.js?v=ce137415" defer></script>
+<script src="../js/site.js?v=77c329ef" data-check="../js/check.js?v=ce137415" defer></script>
 </body>
 </html>
