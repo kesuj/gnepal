@@ -19,7 +19,7 @@
 <link rel="apple-touch-icon" href="/gnepal/assets/icon-180.png">
 <link rel="manifest" href="/gnepal/assets/site.webmanifest">
 <link rel="preload" href="/gnepal/assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/gnepal/css/site.css?v=b9187328">
+<link rel="stylesheet" href="/gnepal/css/site.css?v=b43808aa">
 <script>(function(d,r){var m;r.classList.add('js');window.__site={photosAgain:0,photosLost:0};try{m=localStorage.getItem('motion')}catch(e){}
 if(m?m==='off':window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)r.classList.add('still');
 function again(u,n){return u.replace(/\.(avif|jpg|webp|svg)(\?[^\s,]*)?/g,'.$1?try='+n)}
@@ -48,11 +48,25 @@ if(i.srcset)i.srcset=again(i.srcset,n);i.src=again(i.getAttribute('src'),n)},n<3
 <a class="nav-a" href="/gnepal/systems/">Projects</a>
 <a class="nav-a" href="/gnepal/company/">Company</a>
 <a class="nav-a" href="/gnepal/contact/">Contact</a>
-<a class="nav-a nav-last" href="/gnepal/book/">Book a demo</a>
+<a class="nav-a nav-last" href="/gnepal/book/" data-pick>Book a service</a>
 </nav>
-<a class="btn btn-bar" href="/gnepal/book/">Book a demo</a>
+<a class="btn btn-bar" href="/gnepal/book/" data-pick>Book a service</a>
 <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="nav"><span class="vh">Menu</span><i></i><i></i></button>
 </header>
+<dialog class="pick" id="pick" aria-labelledby="pick-h">
+<div class="pick-in">
+<h2 class="t-m" id="pick-h">What would you like to book?</h2>
+<button type="button" class="pick-x" aria-label="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></button>
+<div class="pick-cols">
+<div><h3>Drones</h3><a href="/gnepal/book/?for=Power-line%20stringing">Power-line stringing</a><a href="/gnepal/book/?for=Mapping%20and%20survey">Mapping and survey</a><a href="/gnepal/book/?for=A%20drone%20demonstration">A drone demonstration</a></div>
+<div><h3>Software</h3><a href="/gnepal/book/?for=A%20learning%20platform">A learning platform</a><a href="/gnepal/book/?for=AI%20for%20our%20work">AI for our work</a><a href="/gnepal/book/?for=A%20website">A website</a><a href="/gnepal/book/?for=Custom%20software">Custom software</a><a href="/gnepal/book/?for=A%20software%20demo">A software demo</a></div>
+<div><h3>Robotics</h3><a href="/gnepal/book/?for=A%20robotics%20project">A robotics project</a><a href="/gnepal/book/?for=A%20prototype%20or%20a%20repair">A prototype or a repair</a><a href="/gnepal/book/?for=A%20robotics%20demo">A robotics demo</a></div>
+<div><h3>Training</h3><a href="/gnepal/book/?for=The%20school%20programme">The school programme</a><a href="/gnepal/book/?for=A%20trial%20class%20for%20my%20school">A trial class for my school</a><a href="/gnepal/book/?for=Classes%20at%20the%20lab">Classes at the lab</a></div>
+<div><h3>Visit</h3><a href="/gnepal/book/?for=A%20visit%20to%20the%20lab">A visit to the lab</a><a href="/gnepal/book/?for=A%20meeting%20about%20a%20project">A meeting about a project</a></div>
+</div>
+<p class="small">Not sure? <a class="go" href="/gnepal/contact/">Write to us</a> or call <a class="go" href="tel:+9779845698805">+977 984-5698805</a>.</p>
+</div>
+</dialog>
 <main id="main">
 <section class="close" data-tone="dark" aria-labelledby="nf-h">
 <img class="big" src="/gnepal/assets/logo.svg?v=a036c05c" width="600" height="600" alt="">
@@ -68,7 +82,7 @@ if(i.srcset)i.srcset=again(i.srcset,n);i.src=again(i.getAttribute('src'),n)},n<3
 <nav aria-label="Ventures"><h2>Ventures</h2><a href="/gnepal/ventures/#grobotics" translate="no">G. Robotics</a><a href="/gnepal/ventures/#kayam" translate="no">Kayam Studios</a><a href="/gnepal/ventures/#prepeasy" translate="no">PrepEasy</a></nav>
 <nav aria-label="What we do"><h2>What we do</h2><a href="/gnepal/drones/">Drones</a><a href="/gnepal/drones/#stringing">Power-line stringing</a><a href="/gnepal/drones/#mapping">Mapping and survey</a><a href="/gnepal/software/">Software</a><a href="/gnepal/robotics/#services">Robotics services</a><a href="/gnepal/robotics/#school">School programme</a></nav>
 <nav aria-label="Projects"><h2>Projects</h2><a href="/gnepal/systems/#lms" translate="no">Gnepal LMS</a><a href="/gnepal/systems/#elt" translate="no">EltNepal</a><a href="/gnepal/systems/#elibrary">E-library</a><a href="/gnepal/systems/#queue">Queuing System</a><a href="/gnepal/systems/#bicycles">QR bicycles</a><a href="/gnepal/systems/#aerial">Aerial Systems</a><a href="/gnepal/systems/#narojeko-bato" translate="no">Narojeko Bato</a><a href="/gnepal/rasuwa/">Rasuwa, 2026</a></nav>
-<nav aria-label="Company"><h2>Company</h2><a href="/gnepal/company/">About G.&nbsp;Nepal</a><a href="/gnepal/research/">Research</a><a href="/gnepal/company/#careers">Careers</a><a href="/gnepal/book/">Book a demo</a><a href="/gnepal/contact/">Contact</a></nav>
+<nav aria-label="Company"><h2>Company</h2><a href="/gnepal/company/">About G.&nbsp;Nepal</a><a href="/gnepal/research/">Research</a><a href="/gnepal/company/#careers">Careers</a><a href="/gnepal/book/" data-pick>Book a service</a><a href="/gnepal/contact/">Contact</a></nav>
 <address><h2>Kathmandu</h2><p>Tri Ratna Marg<br>Buddhanagar-10</p><a href="tel:+9779845698805">+977 984-5698805</a><a href="mailto:contact.gnepal@gmail.com">contact.gnepal@gmail.com</a><a href="https://www.instagram.com/grobotics071/" rel="noopener">Instagram</a></address>
 </div>
 <div class="foot-end">
@@ -78,6 +92,6 @@ if(i.srcset)i.srcset=again(i.srcset,n);i.src=again(i.getAttribute('src'),n)},n<3
 </div>
 <div class="foot-name" aria-hidden="true"></div>
 </footer>
-<script src="/gnepal/js/site.js?v=88daedd6" data-check="/gnepal/js/check.js?v=ce137415" defer></script>
+<script src="/gnepal/js/site.js?v=baa6ed7f" data-check="/gnepal/js/check.js?v=ce137415" defer></script>
 </body>
 </html>
